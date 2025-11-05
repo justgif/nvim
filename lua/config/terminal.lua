@@ -53,4 +53,4 @@ local toggle_terminal = function()
     vim.cmd('normal i')
 end
 
-vim.keymap.set('n', '<leader>tt', toggle_terminal, { desc = '[T]oggle [T]erminal' })
+vim.keymap.set('n', '<leader>t', toggle_terminal, { desc = '[T]erminal' })

@@ -52,7 +52,7 @@ nvim
 
 All keymaps are assumed to be in normal mode unless otherwise stated.
 
-Keymap descriptions surround the the first letters of corresponding words in [] brackets where possible to help remember the keymap. This is also reflected in Neovim with the Which Key plugin.
+Keymap descriptions surround the the first letters of corresponding words in square brackets where possible to help remember the keymap. This is also reflected in Neovim with the Which Key plugin.
 
 Some keymaps may have multiple options, which are formatted as `(X/Y/Z)`. For example, a keymap that looks like `<leader>a(1/2/3)` can be interpretted as the following 3 separate keymaps `<leader>a1`, `<leader>a2`, `<leader>a3`.
 
@@ -65,9 +65,7 @@ By default, `<leader> = <space>`. This can be remapped in `/lua/config/keymaps.l
 | Map | Function |
 |-|-|
 | `<Ctrl>(h/j/k/l)` | Focus Left/Lower/Upper/Right Window |
-| `<leader>ec` | [E]xplore [C]urrent Directory |
-| `<leader>en` | [E]xplore [N]eovim Directory |
-| `<leader>ew` | [E]xplore [W]orking Directory |
+| `<leader>e` | [E]xplore Working Directory |
 
 #### Misc
 
@@ -75,9 +73,8 @@ By default, `<leader> = <space>`. This can be remapped in `/lua/config/keymaps.l
 |-|-|
 | `<leader><Enter>` | Source $MYVIMRC |
 | `<Esc>` | Clear Search Highlights |
-| `<leader>rw` | [R]eplace [W]ord |
-| `<Esc><Esc>` | Return To Normal Mode (From Terminal Mode) |
-| `<leader>tt` | [T]oggle Floating [T]erminal |
+| `<Esc><Esc>` | Normal Mode (From Terminal Mode) |
+| `<leader>t` | [T]erminal |
 
 ### 2.2 Plugins
 
@@ -92,6 +89,12 @@ By default, `<leader> = <space>`. This can be remapped in `/lua/config/keymaps.l
 | `<leader>hr(1/2/3/4)` | [H]arpoon [R]eplace Slot [1/2/3/4] |
 | `<Alt>(1/2/3/4)` | Select Slot [1/2/3/4] |
 
+#### Lazy
+
+| Map | Function |
+|-|-|
+| `<leader>L` | [L]azy |
+
 #### LSP
 
 | Map | Function |
@@ -100,44 +103,34 @@ By default, `<leader> = <space>`. This can be remapped in `/lua/config/keymaps.l
 | `gD` | [G]oto [D]eclaration |
 | `gr` | [G]oto [R]eferences |
 | `gI` | [G]oto [I]mplementation |
-| `<leader>D` | Type [D]efinition |
-| `<leader>ds` | [D]ocument [S]ymbols |
-| `<leader>ws` | [W]orkspace [S]ymbols |
-| `<leader>rn` | [R]e[n]ame |
-| `<leader>ca` | [C]ode [A]ction |
-| `<leader>th` | [T]oggle Inlay [H]ints |
-| `<leader>f` | [F]ormat Buffer |
+| `<leader>a` | Code [A]ction |
+| `<leader>f` | [F]ormat |
+| `<leader>r` | [R]ename |
+| `<leader>lD` | [L]SP Type [D]efinition |
+| `<leader>ld` | [L]SP [D]ocument Symbols |
+| `<leader>lw` | [L]SP [W]orkspace Symbols |
+| `<leader>lh` | [L]SP Inlay [H]ints |
 
 #### Render Markdown
 
 | Map | Function |
 |-|-|
-| `<leader>tm` | [T]oggle [M]arkdown Preview |
+| `<leader>m` | [M]arkdown Preview |
 
 #### Telescope
 
 | Map | Function |
 |-|-|
-| `<leader>u` | Telescope [U]ndo Tree |
-| `<leader>sh` | [S]earch [H]elp Docs |
-| `<leader>sk` | [S]earch [K]eymaps |
-| `<leader>sf` | [S]earch [F]iles |
-| `<leader>ss` | [S]earch [S]elect Telescope |
-| `<leader>sw` | [S]earch Current [W]ord |
-| `<leader>sg` | [S]earch by [G]rep |
+| `<leader><leader>` | Find Files |
+| `<leader>b` | [B]uffers |
+| `<leader>sb` | [S]earch [B]uiltin |
 | `<leader>sd` | [S]earch [D]iagnostics |
-| `<leader>sr` | [S]earch [R]esume (from last search) |
-| `<leader>s.` | [S]earch Recent Files |
-| `<leader>s/` | [S]earch [/] Open Files |
-| `<leader>sn` | [S]earch [N]eovim Config Files |
-| `<leader>/` | Fuzzy Search Current Buffer |
-| `<leader><leader>` | Find Current Open Buffers |
-
-#### Which Key
-
-| Map | Function |
-|-|-|
-| `<leader>?` | Show Current Buffer Keymaps |
+| `<leader>sf` | [S]earch Current [F]ile |
+| `<leader>sg` | [S]earch [G]rep |
+| `<leader>sh` | [S]earch [H]elp |
+| `<leader>sk` | [S]earch [K]eymaps |
+| `<leader>sn` | [S]earch [N]eovim Files |
+| `<leader>u` | [U]ndo History |
 
 [Back to Top](#table-of-contents)
 

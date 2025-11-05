@@ -53,11 +53,11 @@ return {
                     map('gD', vim.lsp.buf.declaration, '[G]oto [D]eclaration')
                     map('gr', require('telescope.builtin').lsp_references, '[G]oto [R]eferences')
                     map('gI', require('telescope.builtin').lsp_implementations, '[G]oto [I]mplementation')
-                    map('<leader>D', require('telescope.builtin').lsp_type_definitions, 'Type [D]efinition')
-                    map('<leader>ds', require('telescope.builtin').lsp_document_symbols, '[D]ocument [S]ymbols')
-                    map('<leader>ws', require('telescope.builtin').lsp_dynamic_workspace_symbols, '[W]orkspace [S]ymbols')
-                    map('<leader>rn', vim.lsp.buf.rename, '[R]e[n]ame')
-                    map('<leader>ca', vim.lsp.buf.code_action, '[C]ode [A]ction', { 'n', 'x' })
+                    map('<leader>a', vim.lsp.buf.code_action, 'Code [A]ction', { 'n', 'x' })
+                    map('<leader>r', vim.lsp.buf.rename, '[R]ename')
+                    map('<leader>lD', require('telescope.builtin').lsp_type_definitions, 'Type [D]efinition')
+                    map('<leader>ld', require('telescope.builtin').lsp_document_symbols, '[D]ocument Symbols')
+                    map('<leader>lw', require('telescope.builtin').lsp_dynamic_workspace_symbols, '[W]orkspace Symbols')
 
                     -- Resolves a difference between version 0.10 and 0.11
                     local function client_supports_method(client, method, bufnr)
@@ -98,9 +98,9 @@ return {
 
                     -- Toggle inlay hints
                     if client and client_supports_method(client, vim.lsp.protocol.Methods.textDocument_inlayHint, event.buf) then
-                        map('<leader>th', function()
+                        map('<leader>lh', function()
                             vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled { bufnr = event.buf })
-                        end, '[T]oggle Inlay [H]ints')
+                        end, 'Inlay [H]ints')
                     end
 
                     -- Format buffer on write
@@ -144,7 +144,7 @@ return {
                 },
             }
 
-            vim.keymap.set('n', '<leader>f', ':lua vim.lsp.buf.format()<CR>', { desc = '[F]ormat Buffer' })
+            vim.keymap.set('n', '<leader>f', ':lua vim.lsp.buf.format()<CR>', { desc = '[F]ormat' })
         end
     },
     {

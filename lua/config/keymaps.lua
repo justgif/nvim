@@ -13,10 +13,8 @@ map('n', '<C-j>', '<C-w>j', { desc = 'Focus Lower Window' })
 map('n', '<C-k>', '<C-w>k', { desc = 'Focus Upper Window' })
 map('n', '<C-l>', '<C-w>l', { desc = 'Focus Right Window' })
 
-map('n', '<leader>ec', ':Ex<CR>', { desc = '[E]xplore [C]urrent Directory' })
-map('n', '<leader>en', ':Ex $MYVIMRC/..<CR>', { desc = '[E]xplore [N]eovim Directory' })
-map('n', '<leader>ew', ':Ex .<CR>', { desc = '[E]xplore [W]orking Directory' })
+map('n', '<leader>e', ':Ex .<CR>', { desc = '[E]xplore Working Directory' })
 
-map('n', '<leader>rw', ':%s/<C-r><C-w>//gc<Left><Left><Left>', { desc = '[R]eplace [W]ord' })
+map('n', '<leader>L', ':Lazy<CR>', { desc = '[L]azy' })
 
 map('t', '<Esc><Esc>', '<C-\\><C-n>', { desc = 'Terminal Mode To Normal Mode' })
