@@ -17,4 +17,6 @@ map('n', '<leader>e', ':Ex .<CR>', { desc = '[E]xplore Working Directory' })
 
 map('n', '<leader>L', ':Lazy<CR>', { desc = '[L]azy' })
 
+map('n', '<leader>R', ':%s/<C-r><C-w>//gc<Left><Left><Left>', { desc = '[R]eplace Word' })
+
 map('t', '<Esc><Esc>', '<C-\\><C-n>', { desc = 'Terminal Mode To Normal Mode' })

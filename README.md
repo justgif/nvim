@@ -71,10 +71,11 @@ By default, `<leader> = <space>`. This can be remapped in `/lua/config/keymaps.l
 
 | Map | Function |
 |-|-|
-| `<leader><Enter>` | Source $MYVIMRC |
 | `<Esc>` | Clear Search Highlights |
 | `<Esc><Esc>` | Normal Mode (From Terminal Mode) |
+| `<leader>R` | [R]eplace Word |
 | `<leader>t` | [T]erminal |
+| `<leader><Enter>` | Source $MYVIMRC |
 
 ### 2.2 Plugins
 
