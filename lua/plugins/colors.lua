@@ -1,11 +1,14 @@
 return {
     {
-        'rebelot/kanagawa.nvim',
-        lazy = false,                         -- Load this during startup if it is the main colorscheme
-        priority = 1000,                      -- Load this before all the other start plugins
+        'folke/tokyonight.nvim',
         config = function()
-            vim.cmd('colorscheme tokyonight') -- Load the colorscheme
+            require('tokyonight').setup({
+                transparent = true,
+                on_colors = function() end,
+                on_highlights = function() end,
+            })
+
+            vim.cmd('colorscheme tokyonight')
         end
     },
-    { 'folke/tokyonight.nvim' }
 }
