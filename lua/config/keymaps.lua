@@ -13,7 +13,8 @@ map("n", "<C-j>", "<C-w>j", { desc = "Focus Lower Window" })
 map("n", "<C-k>", "<C-w>k", { desc = "Focus Upper Window" })
 map("n", "<C-l>", "<C-w>l", { desc = "Focus Right Window" })
 
-map("n", "<leader>e", ":Ex .<CR>", { desc = "[E]xplore Working Directory" })
+map("n", "<leader>E", ":Ex .<CR>", { desc = "[E]xplore Working Directory" })
+map("n", "<leader>e", ":Ex<CR>", { desc = "[E]xplore Current Directory" })
 
 map("n", "<leader>L", ":Lazy<CR>", { desc = "[L]azy" })
 map("n", "<leader>M", ":Mason<CR>", { desc = "[M]ason" })

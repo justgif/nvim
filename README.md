@@ -65,7 +65,8 @@ By default, `<leader> = <space>`. This can be remapped in `/lua/config/keymaps.l
 | Map | Function |
 |-|-|
 | `<Ctrl>(h/j/k/l)` | Focus Left/Lower/Upper/Right Window |
-| `<leader>e` | [E]xplore Working Directory |
+| `<leader>E` | [E]xplore Working Directory |
+| `<leader>e` | [E]xplore Current Directory |
 
 #### Misc
 
