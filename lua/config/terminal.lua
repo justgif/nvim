@@ -2,7 +2,7 @@ local state = {
     floating = {
         buf = -1,
         win = -1,
-    }
+    },
 }
 
 local function create_floating_window(opts)
@@ -26,13 +26,13 @@ local function create_floating_window(opts)
 
     -- Window config
     local win_config = {
-        relative = 'editor',
+        relative = "editor",
         width = width,
         height = height,
         col = col,
         row = row,
-        style = 'minimal',
-        border = 'rounded',
+        style = "minimal",
+        border = "rounded",
     }
 
     -- Create window
@@ -43,14 +43,14 @@ end
 
 local toggle_terminal = function()
     if not vim.api.nvim_win_is_valid(state.floating.win) then
-        state.floating = create_floating_window { buf = state.floating.buf }
-        if vim.bo[state.floating.buf].buftype ~= 'terminal' then
+        state.floating = create_floating_window({ buf = state.floating.buf })
+        if vim.bo[state.floating.buf].buftype ~= "terminal" then
             vim.cmd.terminal()
         end
     else
         vim.api.nvim_win_hide(state.floating.win)
     end
-    vim.cmd('normal i')
+    vim.cmd("normal i")
 end
 
-vim.keymap.set('n', '<leader>t', toggle_terminal, { desc = '[T]erminal' })
+vim.keymap.set("n", "<leader>t", toggle_terminal, { desc = "[T]erminal" })

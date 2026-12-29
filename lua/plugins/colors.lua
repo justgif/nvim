@@ -1,14 +1,14 @@
 return {
     {
-        'folke/tokyonight.nvim',
+        "folke/tokyonight.nvim",
         config = function()
-            require('tokyonight').setup({
+            require("tokyonight").setup({
                 transparent = true,
                 on_colors = function() end,
                 on_highlights = function() end,
             })
 
-            vim.cmd('colorscheme tokyonight')
-        end
+            vim.cmd("colorscheme tokyonight")
+        end,
     },
 }
